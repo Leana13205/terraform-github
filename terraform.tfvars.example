@@ -1,0 +1,2 @@
+github_owner = "your-login"
+webhook_url  = "https://example.com/webhook"
